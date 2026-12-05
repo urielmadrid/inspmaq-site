@@ -29,29 +29,26 @@ export default function Hero() {
     <section className="relative isolate overflow-hidden">
       <div aria-hidden="true" className="blueprint absolute inset-0 -z-10 opacity-60" />
 
-      {/* Vídeo (ou imagem) no topo, dentro da largura do site e com altura contida. Os textos vêm logo abaixo. */}
-      <div className="mx-auto max-w-7xl px-6 pt-6 md:px-10 md:pt-8">
-        <div className="overflow-hidden ring-1 ring-white/10">
-          <div className="brand-rule-thin" />
-          <div className="relative aspect-video w-full bg-brand-panel lg:aspect-[21/9]">
-            {heroVideo ? (
-              <>
-                <HeroVideo src={heroVideo.src} poster={heroVideo.poster} label={heroVideo.label} className="object-center" />
-                {/* Tinta verde-escura: iguala o vídeo ao tom do site */}
-                <div aria-hidden="true" className="absolute inset-0 bg-[#0A3D24]/25 mix-blend-multiply" />
-              </>
-            ) : (
-              <Image
-                src="/hero-inspmaq.webp"
-                alt="Soldador e inspetor de segurança ao lado de um caminhão guindauto da INSPMAQ"
-                fill
-                priority
-                sizes="(min-width: 1280px) 1200px, 100vw"
-                className="object-cover object-[70%_50%]"
-              />
-            )}
-          </div>
-        </div>
+      {/* Vídeo (ou imagem) em tela cheia, de ponta a ponta, logo abaixo do menu. Os textos vêm abaixo dele. */}
+      <div className="relative h-[70svh] min-h-[320px] w-full bg-brand-panel md:h-[calc(100svh-5rem)] md:max-h-[920px]">
+        {heroVideo ? (
+          <>
+            <HeroVideo src={heroVideo.src} poster={heroVideo.poster} label={heroVideo.label} className="object-center" />
+            {/* Tinta verde-escura: iguala o vídeo ao tom do site */}
+            <div aria-hidden="true" className="absolute inset-0 bg-[#0A3D24]/25 mix-blend-multiply" />
+          </>
+        ) : (
+          <Image
+            src="/hero-inspmaq.webp"
+            alt="Soldador e inspetor de segurança ao lado de um caminhão guindauto da INSPMAQ"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-[70%_50%]"
+          />
+        )}
+        {/* Funde a base do vídeo com o fundo do site, sem corte seco */}
+        <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-[#101311] to-transparent" />
       </div>
 
       <div className="mx-auto max-w-7xl px-6 pb-10 pt-10 md:px-10 lg:pb-16 lg:pt-14">
