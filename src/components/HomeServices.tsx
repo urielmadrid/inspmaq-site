@@ -45,10 +45,12 @@ export default function HomeServices() {
               alt="Soldador e inspetor de segurança ao lado de um caminhão guindauto da INSPMAQ"
               fill
               sizes="(min-width: 1024px) 46vw, 100vw"
-              className="object-cover object-[70%_50%] lg:object-right"
+              className="object-cover object-center"
             />
-            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#101311] lg:bg-gradient-to-r lg:from-[#101311] lg:via-[#101311]/40 lg:to-transparent" />
-            <div aria-hidden="true" className="absolute inset-x-0 bottom-0 hidden h-1/4 bg-gradient-to-t from-[#101311] to-transparent lg:block" />
+            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#101311] lg:bg-gradient-to-r lg:from-[#101311] lg:via-[#101311]/25 lg:to-transparent" />
+            <div aria-hidden="true" className="absolute inset-x-0 bottom-0 hidden h-1/5 bg-gradient-to-t from-[#101311] to-transparent lg:block" />
+            <div aria-hidden="true" className="absolute inset-x-0 top-0 hidden h-[12%] bg-gradient-to-b from-[#101311] to-transparent lg:block" />
+            <div aria-hidden="true" className="absolute inset-y-0 right-0 hidden w-[8%] bg-gradient-to-l from-[#101311] to-transparent lg:block" />
           </div>
 
           <div className="relative lg:flex lg:min-h-[30rem] lg:max-w-[50%] lg:flex-col lg:justify-center">
